@@ -1,0 +1,3 @@
+CONTAINER ID   IMAGE         COMMAND                  CREATED              STATUS                      PORTS                                         NAMES
+c1da4431c512   sampleapp     "/bin/sh -c 'python3…"   About a minute ago   Up About a minute           0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   samplerunning
+95ed239455e9   hello-world   "/hello"                 15 minutes ago       Exited (0) 15 minutes ago                                                 thirsty_hugle
